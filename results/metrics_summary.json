@@ -1,0 +1,84 @@
+{
+  "cpp_rtl_bit_exact_verification": {
+    "input_iq_samples": 4096,
+    "decimated_output_samples": 512,
+    "max_lsb_error_vs_python_golden": 0,
+    "mismatched_samples": 0,
+    "verification_time_us": 3061.2,
+    "emulator_throughput_msps": 9.48521
+  },
+  "cic_and_droop_comp": {
+    "cic_stages": 4,
+    "decimation_factor": 8,
+    "uncompensated_passband_droop_db": -2.756220822899889,
+    "compensated_q14_passband_ripple_db": 0.013191986765142438,
+    "first_folding_band_worst_alias_db": -46.25736226101327
+  },
+  "wordlength_quantization": {
+    "float64_sll_db": -84.16485805096872,
+    "wordlength_sweep": [
+      {
+        "bits": 8,
+        "q_format": "Q1.7",
+        "measured_sqnr_db": 48.506202303764816,
+        "theoretical_sqnr_db": 48.50837851428585,
+        "achieved_stopband_sll_db": -38.46288181362744
+      },
+      {
+        "bits": 10,
+        "q_format": "Q1.9",
+        "measured_sqnr_db": 60.4717990741033,
+        "theoretical_sqnr_db": 60.54837851428585,
+        "achieved_stopband_sll_db": -49.680504480625004
+      },
+      {
+        "bits": 12,
+        "q_format": "Q1.11",
+        "measured_sqnr_db": 72.56043080361539,
+        "theoretical_sqnr_db": 72.58837851428585,
+        "achieved_stopband_sll_db": -59.800415500903476
+      },
+      {
+        "bits": 14,
+        "q_format": "Q1.13",
+        "measured_sqnr_db": 84.40392988430665,
+        "theoretical_sqnr_db": 84.62837851428586,
+        "achieved_stopband_sll_db": -73.88159278594658
+      },
+      {
+        "bits": 16,
+        "q_format": "Q1.15",
+        "measured_sqnr_db": 97.20893581857923,
+        "theoretical_sqnr_db": 96.66837851428585,
+        "achieved_stopband_sll_db": -82.3259242594562
+      },
+      {
+        "bits": 18,
+        "q_format": "Q1.17",
+        "measured_sqnr_db": 108.66546560844256,
+        "theoretical_sqnr_db": 108.70837851428584,
+        "achieved_stopband_sll_db": -83.15863062550137
+      }
+    ]
+  },
+  "rounding_vs_truncation": {
+    "truncation_mean_bias_lsb": -0.4996579425541435,
+    "convergent_mean_bias_lsb": -0.0001500685383954386,
+    "truncation_dc_spur_dbfs": -96.33034184317482,
+    "convergent_dc_spur_dbfs": -165.91075012991536,
+    "sqnr_truncation_db": 88.33013440220927,
+    "sqnr_convergent_db": 94.41427774385419
+  },
+  "end_to_end_chain": {
+    "end_to_end_chain_sqnr_db": 80.13353544752047
+  },
+  "hardware_budget": {
+    "cic_hogenauer_acc_bits": 28,
+    "dsp48_fir_acc_bits": 40,
+    "mmacs_single_stage_direct": 81920.0,
+    "mmacs_polyphase_fir": 10240.0,
+    "mmacs_cic_multirate": 2120.0,
+    "mac_reduction_vs_direct_pct": 97.412109375,
+    "mac_reduction_vs_polyphase_pct": 79.296875
+  }
+}

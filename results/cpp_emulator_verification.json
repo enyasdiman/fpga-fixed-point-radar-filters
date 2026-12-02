@@ -1,0 +1,8 @@
+{
+  "input_iq_samples": 4096,
+  "decimated_output_samples": 512,
+  "max_lsb_error_vs_python_golden": 0,
+  "mismatched_samples": 0,
+  "verification_time_us": 3061.2,
+  "emulator_throughput_msps": 9.48521
+}
